@@ -1,2 +1,3 @@
 # Loan rules
-Loan period: 7 days.
+Loan period: 14 days.
+Renewal: one extension.
